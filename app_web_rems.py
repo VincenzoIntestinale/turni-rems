@@ -23,7 +23,7 @@ DB_OPERATORI = {
     "VINCENZO INTESTINALE": (3, 3), "ROSSELLA COMPAGNONE": (5, 5),
 }
 FASCE = ["09:00 - 14:00", "15:00 - 20:00"]
-MAX_SLOTS = 5
+MAX_SLOTS = 6
 FILE_DATI = "archivio_turni_rems_cloud.json"
 
 TOKEN_GITHUB = st.secrets.get("chiave_github", "").strip()
